@@ -1,0 +1,23 @@
+
+.property{
+    font-weight: bold;
+    color:red;
+}
+
+button{
+    height:50px;
+    width:50px;
+    border-radius: 50%;
+    background-color: grey;
+    border: none;
+    color:rgb(223, 216, 216);
+}
+
+button:hover {
+    color: green;
+    background-color: white;
+}
+
+
+
+
